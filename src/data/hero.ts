@@ -16,14 +16,10 @@ export const hero: HeroData = {
     ru: '7+ лет в продакшене: веб и мобильные продукты на React и React Native. Свои продукты довожу до релиза: Rivella в 2026 году работала в продакшене у клуба симрейсинга, Prosvetum опубликован в App Store.',
     en: '7+ years shipping production web and mobile software in React and React Native. I take my own products all the way to release: Rivella ran in production at a sim-racing club in 2026, and Prosvetum is on the App Store.',
   },
-  location: {
-    ru: 'Кишинёв, Молдова · UTC+2/+3',
-    en: 'Chișinău, Moldova · UTC+2/+3',
-  },
   // Citizenship lives in the proof strip, so it is not repeated here.
   availability: {
-    ru: 'Удалённо, офис в Кишинёве или релокация по ЕС · готов приступить сразу',
-    en: 'Remote, on‑site in Chișinău, or relocation within the EU · Available immediately',
+    ru: 'Удалённо или релокация по ЕС · готов приступить сразу',
+    en: 'Remote or relocation within the EU · Available immediately',
   },
   proof: [
     { ru: '7+ лет в продакшене', en: '7+ years in production' },
