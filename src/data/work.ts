@@ -151,8 +151,8 @@ export const work: CaseStudy[] = [
       en: 'A restaurant CRM for a Romanian HoReCa software vendor in business since 1991: three separate apps for administrators, kitchen staff and waiters.',
     },
     role: {
-      ru: 'Единственный фронтенд-разработчик на проекте: все три приложения на Next.js и TypeScript с нуля.',
-      en: 'The only frontend engineer on the project: all three apps built from scratch in Next.js and TypeScript.',
+      ru: 'Единственный фронтенд-разработчик на проекте: переписал все три рабочих приложения на React, TypeScript, Vite и Mantine.',
+      en: 'The only frontend engineer on the project: rebuilt all three production apps in React, TypeScript, Vite and Mantine.',
     },
     evidence: [
       {
@@ -164,7 +164,7 @@ export const work: CaseStudy[] = [
         en: 'Dense tables, filtering, validation and long forms over REST APIs.',
       },
     ],
-    stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'REST API'],
+    stack: ['React', 'TypeScript', 'Vite', 'Mantine', 'REST API'],
   },
   {
     title: {

@@ -16,13 +16,7 @@ export const experience: ExperienceItem[] = [
       ru: 'CRM для ресторанов у румынского разработчика ПО для HoReCa: три отдельных приложения для администратора, кухни и официантов. Единственный фронтенд-разработчик на проекте.',
       en: 'Restaurant CRM for a Romanian HoReCa software vendor: three separate apps for administrators, kitchen staff and waiters. The only frontend engineer on the project.',
     },
-    technologies: [
-      'Next.js',
-      'React',
-      'TypeScript',
-      'Tailwind CSS',
-      'REST API',
-    ],
+    technologies: ['React', 'TypeScript', 'Vite', 'Mantine', 'REST API'],
   },
   {
     company: { ru: 'TeamArt — EVCARGO', en: 'TeamArt — EVCARGO' },
