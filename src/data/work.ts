@@ -1,9 +1,9 @@
 import type { CaseStudy } from '../types'
 
 /**
- * Order is deliberate: Rivella is the strongest public technical proof — it is
- * deployed, it is verifiable, and nothing about it depends on a private
- * repository. Prosvetum is the published mobile proof, Profit Controller the
+ * Order is deliberate: Rivella is the strongest technical proof. It ran in
+ * production at one business (a sim-racing club) in 2026 and is described in
+ * the past tense, with no link to its site. Prosvetum is the published mobile proof, Profit Controller the
  * private one. EVCARGO is the long-running commercial evidence.
  *
  * Multisoft is a TeamArt client project: it sits with EVCARGO as commercial
@@ -19,31 +19,30 @@ export const work: CaseStudy[] = [
       ru: 'Rivella — мультитенантный AI-ассистент записи',
       en: 'Rivella — multi-tenant AI booking assistant',
     },
-    badge: { ru: 'Развёрнут', en: 'Deployed' },
     context: {
-      ru: 'Бизнесы, которые живут на записи, теряют заявки вне рабочих часов. Rivella сама отвечает клиентам в Telegram и доводит их до брони.',
-      en: 'Appointment-based businesses lose the enquiries that arrive after hours. Rivella answers customers in Telegram on its own and takes them to a booking.',
+      ru: 'Бизнесы, которые живут на записи, теряют заявки вне рабочих часов. Rivella сама отвечала клиентам в Telegram и доводила их до брони.',
+      en: 'Appointment-based businesses lose the enquiries that arrive after hours. Rivella answered customers in Telegram on its own and took them to a booking.',
     },
     role: {
       ru: 'Сделал и развернул один: админка, API, модель данных, ассистент и деплой.',
       en: 'Built and deployed solo: the admin panel, API, data model, assistant and deployment.',
     },
     system: {
-      ru: 'Next.js и TypeScript на админке, NestJS и Prisma на API, PostgreSQL 16 в кластере. Модель данных с разделением по тенантам: ненулевой ключ тенанта на всех 12 таблицах, у каждого тенанта свой процесс бота за вебхуком по слагу, у суперадмина отдельная стратегия аутентификации и своя таблица. Ассистент работает в ограниченном цикле с вызовом инструментов — 15 инструментов, не больше 8 итераций и 120 секунд на диалог — с полнотекстовым поиском PostgreSQL (tsvector) по базе знаний тенанта и валидатором ответа перед отправкой. YClients: слоты, создание, перенос и отмена записей, бронь подтверждает менеджер, гонка на стороне провайдера обработана. Пять фоновых задач: напоминания, follow-up после визита, неявки, брошенные заявки, ежедневный дайджест.',
-      en: 'Next.js and TypeScript on the admin, NestJS and Prisma on the API, PostgreSQL 16 in the cluster. A tenant-scoped data model with non-null tenant keys across all 12 tenant-scoped tables, each tenant running its own bot process behind a per-slug webhook, and the superadmin on a separate auth strategy with its own table. The assistant runs a bounded tool-calling loop — 15 tools, capped at 8 iterations and 120 seconds per turn — with PostgreSQL full-text search (tsvector) over that tenant’s knowledge base and an output validator in front of every reply. YClients: availability, creating, rescheduling and cancelling appointments, a manager confirms the booking, and the provider’s booking race is handled. Five scheduled jobs: reminders, post-visit follow-ups, no-show detection, abandoned-booking recovery and a daily digest.',
+      ru: 'Next.js и TypeScript на админке, NestJS и Prisma на API, PostgreSQL. Модель данных с разделением по тенантам: ненулевой ключ тенанта в таблицах, у каждого тенанта был свой процесс бота за вебхуком по слагу, у суперадмина отдельная стратегия аутентификации и своя таблица. Ассистент работал в ограниченном цикле с вызовом инструментов (15 инструментов), с полнотекстовым поиском PostgreSQL (tsvector) по базе знаний тенанта и валидатором ответа перед отправкой. YClients: слоты, создание, перенос и отмена записей, бронь подтверждал менеджер, гонка на стороне провайдера обработана. Пять фоновых задач: напоминания, follow-up после визита, неявки, брошенные заявки, ежедневный дайджест.',
+      en: 'Next.js and TypeScript on the admin, NestJS and Prisma on the API, PostgreSQL. A tenant-scoped data model with non-null tenant keys, each tenant ran its own bot process behind a per-slug webhook, and the superadmin on a separate auth strategy with its own table. The assistant ran a bounded tool-calling loop over 15 tools, with PostgreSQL full-text search (tsvector) over that tenant’s knowledge base and an output validator in front of every reply. YClients: availability, creating, rescheduling and cancelling appointments, a manager confirmed the booking, and the provider’s booking race was handled. Five scheduled jobs: reminders, post-visit follow-ups, no-show detection, abandoned-booking recovery and a daily digest.',
     },
     evidence: [
       {
-        ru: 'Работает в продакшене у нескольких бизнесов: GitHub Actions собирает Docker-образы, VPS их разворачивает.',
-        en: 'Running in production for several businesses: GitHub Actions builds Docker images and a VPS deploys them.',
+        ru: 'В 2026 году работала в продакшене у одного бизнеса, клуба симрейсинга: GitHub Actions собирал Docker-образы и разворачивал их на VPS.',
+        en: 'Ran in production at one business, a sim-racing club, in 2026: GitHub Actions built Docker images and deployed them to a VPS.',
       },
       {
         ru: 'Ассистент на Claude API: 15 инструментов, проверка каждого ответа перед отправкой, поиск по базе знаний клиента.',
-        en: 'Assistant on the Claude API: 15 tools, every reply checked before it is sent, search over each client’s knowledge base.',
+        en: 'Assistant on the Claude API: 15 tools, every reply checked before it was sent, search over each client’s knowledge base.',
       },
       {
-        ru: '138 тестов API, OpenAPI-спека на 46 путей, интеграции с Telegram и YClients.',
-        en: '138 API tests, a 46-path OpenAPI spec, Telegram and YClients integrations.',
+        ru: '138 тестов API, OpenAPI-спека, интеграции с Telegram и YClients.',
+        en: '138 API tests, an OpenAPI spec, Telegram and YClients integrations.',
       },
     ],
     stack: [
@@ -51,13 +50,12 @@ export const work: CaseStudy[] = [
       'TypeScript',
       'NestJS',
       'Prisma',
-      'PostgreSQL 16',
+      'PostgreSQL',
       'Docker',
       'GitHub Actions',
       'Telegram Bot API',
       'YClients API',
     ],
-    links: { live: 'https://rivella.app' },
   },
   {
     title: {

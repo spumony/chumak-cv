@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Aleksandr Chumak — Senior Full-Stack Engineer",
-    "description": "Senior Full-Stack Engineer with 7+ years in React, TypeScript and Next.js. Production CRMs for logistics and restaurants, React Native, and my own AI products taken from idea to release."
+    "title": "Aleksandr Chumak — Full-Stack Engineer",
+    "description": "Full-Stack Engineer with 7+ years in React, TypeScript and Next.js. Production CRMs for logistics and restaurants, React Native, and my own AI products taken from idea to release."
   },
   "nav": {
     "work": "Work",
@@ -42,7 +42,7 @@
     "writeup": "Write-up"
   },
   "contact": {
-    "lead": "Open to senior frontend and product-engineering roles across the EU. Email is the fastest way to reach me.",
+    "lead": "Open to full-stack, frontend and product-engineering roles across the EU. Email is the fastest way to reach me.",
     "copyEmail": "Copy email",
     "copied": "Copied",
     "openPhoto": "Open photo",

@@ -15,7 +15,7 @@ const TEXT = {
     badge: 'Open to work',
     title: "I'm looking for my next team",
     about:
-      "I'm a Senior Full-Stack Engineer: React, TypeScript, Next.js, and AI features on the Claude API. I'm an EU citizen, so no visa sponsorship is needed. I can work remotely or relocate within the EU.",
+      "I'm a Full-Stack Engineer: React, TypeScript, Next.js, and AI features on the Claude API. I'm an EU citizen, so no visa sponsorship is needed. I can work remotely or relocate within the EU.",
     ask: "If your team is hiring, or you know one that is, I'd be glad to hear from you. An intro to the right person helps a lot.",
     email: 'Email me',
     cv: 'See my CV',
@@ -25,7 +25,7 @@ const TEXT = {
     badge: 'Открыт к работе',
     title: 'Ищу новую команду',
     about:
-      'Я Senior Full-Stack инженер: React, TypeScript, Next.js и AI-фичи на Claude API. У меня гражданство ЕС, визовое спонсорство не нужно. Работаю удалённо или готов переехать в пределах ЕС.',
+      'Я Full-Stack инженер: React, TypeScript, Next.js и AI-фичи на Claude API. У меня гражданство ЕС, визовое спонсорство не нужно. Работаю удалённо или готов переехать в пределах ЕС.',
     ask: 'Если ваша команда ищет инженера или вы знаете такую, напишите мне. Знакомство с нужным человеком очень поможет.',
     email: 'Написать на почту',
     cv: 'Резюме',

@@ -4,8 +4,8 @@ import type { HeroData } from '../types'
 export const hero: HeroData = {
   name: { ru: 'Александр Чумак', en: 'Aleksandr Chumak' },
   role: {
-    ru: 'Senior Full-Stack инженер',
-    en: 'Senior Full-Stack Engineer',
+    ru: 'Full-Stack инженер',
+    en: 'Full-Stack Engineer',
   },
   stack: {
     ru: 'React · TypeScript · Next.js · Node · React Native',
@@ -13,8 +13,8 @@ export const hero: HeroData = {
   },
   // Two sentences: the cards below carry the detail.
   pitch: {
-    ru: '7+ лет в продакшене: веб и мобильные продукты на React и React Native. Свои продукты довожу до релиза: Rivella работает в продакшене, Prosvetum опубликован в App Store.',
-    en: '7+ years shipping production web and mobile software in React and React Native. I take my own products all the way to release: Rivella runs in production and Prosvetum is on the App Store.',
+    ru: '7+ лет в продакшене: веб и мобильные продукты на React и React Native. Свои продукты довожу до релиза: Rivella в 2026 году работала в продакшене у клуба симрейсинга, Prosvetum опубликован в App Store.',
+    en: '7+ years shipping production web and mobile software in React and React Native. I take my own products all the way to release: Rivella ran in production at a sim-racing club in 2026, and Prosvetum is on the App Store.',
   },
   location: {
     ru: 'Кишинёв, Молдова · UTC+2/+3',
