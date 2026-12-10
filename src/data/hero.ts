@@ -13,8 +13,8 @@ export const hero: HeroData = {
   },
   // Two sentences: the cards below carry the detail.
   pitch: {
-    ru: '7+ лет в продакшене: веб и мобильные продукты на React и React Native. Свои продукты довожу до релиза: Rivella в 2026 году работала в продакшене у клуба симрейсинга, Prosvetum опубликован в App Store.',
-    en: '7+ years shipping production web and mobile software in React and React Native. I take my own products all the way to release: Rivella ran in production at a sim-racing club in 2026, and Prosvetum is on the App Store.',
+    ru: '7+ лет в продакшене: веб и мобильные продукты на React и React Native. Свои продукты довожу до релиза: Rivella в 2026 году работала в продакшене у нескольких клиентов, включая клуб симрейсинга, Prosvetum опубликован в App Store.',
+    en: '7+ years shipping production web and mobile software in React and React Native. I take my own products all the way to release: Rivella ran in production at several businesses, including a sim-racing club, in 2026, and Prosvetum is on the App Store.',
   },
   // Citizenship lives in the proof strip, so it is not repeated here.
   availability: {

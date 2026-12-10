@@ -2,7 +2,7 @@ import type { CaseStudy } from '../types'
 
 /**
  * Order is deliberate: Rivella is the strongest technical proof. It ran in
- * production at one business (a sim-racing club) in 2026 and is described in
+ * production at several businesses, including a sim-racing club, in 2026 and is described in
  * the past tense, with no link to its site. Prosvetum is the published mobile proof, Profit Controller the
  * private one. EVCARGO is the long-running commercial evidence.
  *
@@ -33,8 +33,8 @@ export const work: CaseStudy[] = [
     },
     evidence: [
       {
-        ru: 'В 2026 году работала в продакшене у одного бизнеса, клуба симрейсинга: GitHub Actions собирал Docker-образы и разворачивал их на VPS.',
-        en: 'Ran in production at one business, a sim-racing club, in 2026: GitHub Actions built Docker images and deployed them to a VPS.',
+        ru: 'В 2026 году работала в продакшене у нескольких клиентов, включая клуб симрейсинга: GitHub Actions собирал Docker-образы и разворачивал их на VPS.',
+        en: 'Ran in production at several businesses, including a sim-racing club, in 2026: GitHub Actions built Docker images and deployed them to a VPS.',
       },
       {
         ru: 'Ассистент на Claude API: 15 инструментов, проверка каждого ответа перед отправкой, поиск по базе знаний клиента.',
