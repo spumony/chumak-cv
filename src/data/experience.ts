@@ -1,7 +1,7 @@
 import type { ExperienceItem } from '../types'
 
-// One sentence of scope per role. The TeamArt projects have no bullets on
-// purpose: their detail lives in the Selected work cards.
+// One sentence of scope per role. Project detail lives in the Selected work
+// cards; the bullets under EVCARGO cover what I did for the TeamArt team.
 // Facts are governed by docs/private/candidate-evidence.md.
 export const experience: ExperienceItem[] = [
   {
@@ -13,8 +13,8 @@ export const experience: ExperienceItem[] = [
     },
     period: { ru: '01.2026 — 08.2026', en: 'Jan 2026 — Aug 2026' },
     description: {
-      ru: 'CRM для ресторанов у румынского разработчика ПО для HoReCa: три отдельных приложения для администратора, кухни и официантов. Единственный фронтенд-разработчик на проекте.',
-      en: 'Restaurant CRM for a Romanian HoReCa software vendor: three separate apps for administrators, kitchen staff and waiters. The only frontend engineer on the project.',
+      ru: 'CRM для ресторанов у румынского разработчика ПО для HoReCa: три отдельных приложения для администратора, кухни и официантов. Единственный фронтенд-разработчик на проекте, в паре с одним бэкенд-разработчиком.',
+      en: 'Restaurant CRM for a Romanian HoReCa software vendor: three separate apps for administrators, kitchen staff and waiters. The only frontend engineer on the project, working with one backend developer.',
     },
     technologies: ['React', 'TypeScript', 'Vite', 'Mantine', 'REST API'],
   },
@@ -22,14 +22,28 @@ export const experience: ExperienceItem[] = [
     company: { ru: 'TeamArt — EVCARGO', en: 'TeamArt — EVCARGO' },
     location: { ru: 'Удалённо', en: 'Remote' },
     role: {
-      ru: 'Frontend-разработчик',
-      en: 'Frontend Developer',
+      ru: 'Frontend-разработчик, Senior с января 2025',
+      en: 'Frontend Developer, Senior from Jan 2025',
     },
     period: { ru: '02.2021 — 12.2025', en: 'Feb 2021 — Dec 2025' },
     description: {
       ru: 'Пять лет на CRM для логистики и перевозок британского оператора, веб и мобильное приложение, в кросс-функциональной Scrum-команде.',
       en: 'Five years on a logistics and transport CRM for a UK logistics operator, web and mobile, in a cross-functional Scrum team.',
     },
+    bullets: [
+      {
+        ru: 'В январе 2025 года стал Senior, взяв на себя фронтенд EVCARGO: спроектировал архитектуру и структуру проекта, вместе со старшим бэкенд-разработчиком обсуждал с клиентом архитектуру, требования и оценки.',
+        en: 'Promoted to Senior in January 2025 after taking ownership of the EVCARGO frontend: designed its architecture and project structure, and joined client calls with the senior backend engineer on architecture, requirements and estimates.',
+      },
+      {
+        ru: 'Первый инженер в молдавском офисе TeamArt, который за год вырос примерно до 15 инженеров. Вводил в курс дела тех, кто приходил на мой проект, и проверял их первые pull request.',
+        en: 'First engineer in the TeamArt Moldova office, which grew to about 15 engineers within a year. Onboarded the engineers who joined my project and reviewed their first pull requests.',
+      },
+      {
+        ru: 'С 2023 года собеседовал фронтенд-кандидатов вместе со старшим full-stack инженером компании и проверял их тестовые задания.',
+        en: "From 2023, interviewed frontend candidates alongside the company's senior full-stack engineer and reviewed their test tasks.",
+      },
+    ],
     technologies: [
       'React',
       'TypeScript',
