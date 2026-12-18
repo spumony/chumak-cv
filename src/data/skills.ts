@@ -24,7 +24,7 @@ export const skills: SkillCategory[] = [
       'Redux Toolkit',
       'Vite',
       'Mantine',
-      'PWA',
+      'PrimeReact',
       'Axios',
       'NativeWind',
       'Zod',
@@ -40,7 +40,6 @@ export const skills: SkillCategory[] = [
       en: 'Architecture & Quality',
     },
     items: [
-      { ru: 'Дизайн-системы', en: 'Design systems' },
       { ru: 'Библиотеки компонентов', en: 'Component libraries' },
       { ru: 'Интеграция REST', en: 'REST integration' },
       { ru: 'Сценарии аутентификации', en: 'Auth flows' },
@@ -60,6 +59,7 @@ export const skills: SkillCategory[] = [
     items: [
       'Node.js',
       'NestJS',
+      'SQL',
       'PostgreSQL',
       'Prisma',
       'Drizzle ORM',
@@ -70,6 +70,7 @@ export const skills: SkillCategory[] = [
       'Supabase',
       'pgvector',
       'Docker',
+      'AWS (EC2, S3, RDS)',
       { ru: 'Дизайн REST API', en: 'REST API design' },
       'OpenAPI / Swagger',
       'JWT',

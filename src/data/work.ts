@@ -151,36 +151,28 @@ export const work: CaseStudy[] = [
     badge: { ru: 'TeamArt', en: 'TeamArt' },
     period: { ru: '01.2026 — 08.2026', en: 'Jan 2026 — Aug 2026' },
     context: {
-      ru: 'CRM для ресторанов у румынского разработчика ПО для HoReCa, на рынке с 1991 года: три отдельных приложения для администратора, кухни и официантов.',
-      en: 'A restaurant CRM for a Romanian HoReCa software vendor in business since 1991: three separate apps for administrators, kitchen staff and waiters.',
+      ru: 'Три приложения румынского разработчика ПО для отелей и ресторанов, на рынке с 1991 года: для официантов, кухни и администрации.',
+      en: 'Three apps of a Romanian software vendor for hotels and restaurants, in business since 1991: for waiters, the kitchen and administration.',
     },
     role: {
-      ru: 'Единственный фронтенд-разработчик на проекте: переписал legacy-код всех трёх рабочих приложений на React, TypeScript, Vite и Mantine и полностью обновил дизайн по макетам из Figma.',
-      en: 'The only frontend engineer on the project: rebuilt all three production apps in React, TypeScript, Vite and Mantine, replacing the legacy code and doing a full redesign from Figma mockups.',
+      ru: 'Работал над всеми тремя приложениями вместе с другими разработчиками. Отвечал за редизайн фронтенда кухонного экрана заказов, для официантов сделал карточки товаров и страницу оплаты.',
+      en: 'Worked on all three apps with other developers. Owned the frontend redesign of the kitchen order display, and built the product cards and the payment page for waiters.',
     },
     evidence: [
       {
-        ru: 'Спроектировал систему компонентов, структуру роутинга и фронтенд-стандарты, описал их в документации.',
-        en: 'Designed and documented the component system, routing structure and frontend conventions.',
+        ru: 'Уменьшил основной бандл с 1757 до 1189 КБ (−32%): страницы и экспорт в PDF загружаются по требованию.',
+        en: 'Cut the main bundle from 1,757 to 1,189 kB (−32%) by loading pages and the PDF export on demand.',
       },
       {
-        ru: 'Сделал редактор плана зала отдельным React-пакетом: столы перетаскиваются, план масштабируется и двигается.',
-        en: 'Built the restaurant floor plan editor as a separate React package, with drag-and-drop tables, zoom and pan.',
+        ru: 'Мемоизировал карточки заказов: обновление данных больше не перерисовывает каждую карточку.',
+        en: 'Memoised the order cards, so a data refresh no longer re-renders every card.',
       },
       {
-        ru: 'Добавил в приложение официанта сканирование QR-кодов и чтение NFC-меток прямо в браузере. Приложения кухни и официантов устанавливаются как PWA.',
-        en: 'Added QR code scanning and in-browser NFC tag reading to the waiter app. The kitchen and waiter apps install as PWAs.',
+        ru: 'Закрыл open redirect после входа, внедрил Vitest и вместе с QA написал регрессионные тесты на Playwright.',
+        en: 'Closed an open redirect after login, introduced Vitest and wrote Playwright regression tests together with QA.',
       },
     ],
-    stack: [
-      'React',
-      'TypeScript',
-      'Vite',
-      'Mantine',
-      'PWA',
-      'Web NFC',
-      'REST API',
-    ],
+    stack: ['React', 'TypeScript', 'Vite', 'Mantine', 'Vitest', 'Playwright'],
   },
   {
     title: {
@@ -194,34 +186,38 @@ export const work: CaseStudy[] = [
       en: 'A logistics and transport CRM for a UK logistics operator of around 3,000 staff: a web app and a mobile app. About 200 dispatchers used the web app every day.',
     },
     role: {
-      ru: 'Один из двух фронтенд-разработчиков в команде из шести человек. Отвечал за архитектуру фронтенда, дизайн-систему и библиотеку компонентов, был единственным разработчиком мобильного приложения.',
-      en: 'One of two frontend engineers in a team of six. Owned the frontend architecture, design system and component library, and was the only engineer on the mobile app.',
+      ru: 'Взял на себя фронтенд проекта, его архитектуру и структуру, и стал Senior. С 2024 года вёл ещё и существующее мобильное приложение на React Native.',
+      en: 'Took ownership of the frontend, its architecture and project structure, and was promoted to Senior. From 2024 also took over the existing React Native app.',
     },
     system: {
-      ru: 'Сначала общая дизайн-система и библиотека компонентов, затем клиентская архитектура вокруг них — поэтому новые экраны сразу выглядели и работали единообразно. Данные из REST шли через React Query и Axios в одном месте, поэтому обновление токенов, кэширование, пагинация, фильтрация, инвалидация и обработка ошибок работали одинаково на всех экранах. Статусы и чат обновлялись в реальном времени через Socket.IO. В мобильном приложении обновил React Native и библиотеки, перевёл классовые компоненты на хуки. Исправил фильтр по датам, который сдвигал результаты у диспетчеров в других часовых поясах.',
-      en: 'The shared design system and component library came first, then the client architecture around them, so new screens inherited consistency instead of re-deriving it. REST data went through React Query and Axios in one place, so auth refresh, caching, pagination, filtering, invalidation and error handling behaved identically everywhere. Status updates and chat ran in real time over Socket.IO. On mobile, I upgraded React Native and its libraries and moved class components to hooks. I also fixed a date filter that shifted results for dispatchers outside the server’s time zone.',
+      ru: 'Разбил веб-приложение на чанки, длинные списки загружал из API постранично, повторные запросы кэшировал через React Query, в поиск добавил debounce. Для редизайна бронирований сделал внутри приложения каталог общих компонентов, чтобы команда находила их и переиспользовала. Обновления в реальном времени шли через SignalR. Исправил фильтр по датам, который сдвигал результаты у диспетчеров в других часовых поясах. В мобильном приложении перевёл классовые компоненты на хуки, участвовал в обновлении React Native и делил с коллегой публикацию в сторах.',
+      en: 'Split the web app into chunks, loaded long lists page by page from the API, cached repeat requests with React Query and debounced search. Set up an in-app catalogue of shared components for the bookings redesign, so the team could find and reuse them. Real-time updates ran over SignalR. Fixed a date filter that shifted results for dispatchers outside the server’s time zone. On mobile, moved class components to hooks, worked on the React Native upgrade and shared store publishing with a colleague.',
     },
     evidence: [
       {
-        ru: 'Наладил e2e-тестирование с нуля: около 200 тестов Playwright на критичные сценарии диспетчеров, запуск в CI на каждый pull request. В продакшен стало попадать меньше багов, ручная проверка перед релизом сократилась.',
-        en: 'Set up end-to-end testing from nothing: about 200 Playwright tests on the critical dispatcher flows, run in CI on every pull request. Fewer bugs reached production and the manual check before each release got shorter.',
+        ru: 'Сделал экраны водителей и машин и перетаскивание нескольких заказов в планировщике доставок, с проверкой машин по данным британской DVLA.',
+        en: 'Built the driver and vehicle screens and multi-select drag-and-drop of bookings in the delivery planner, with vehicle checks against UK DVLA data.',
       },
       {
-        ru: 'Принял существующее приложение на React Native для iOS и Android и сам выпускал его релизы в App Store и Google Play.',
-        en: 'Took over the existing React Native app for iOS and Android and shipped its App Store and Google Play releases myself.',
+        ru: 'Писал тесты на Playwright для модуля заказов и юнит-тесты на Jest. С набором тестов команды ручная проверка перед релизом стала в 2–3 раза короче.',
+        en: 'Wrote Playwright tests for the orders module and Jest unit tests. With the team’s test suite in place, the manual check before a release became 2–3 times shorter.',
       },
       {
-        ru: 'Был ментором второго фронтенд-разработчика, от первых дней в роли Junior до уровня Middle: регулярные code review и парная работа.',
-        en: 'Mentored the other frontend engineer from junior to mid level, with regular code reviews and pair work.',
+        ru: 'Открыл 450+ pull request и проверил 300+ чужих. Был ментором junior-фронтендера, который вырос до уровня Middle.',
+        en: 'Opened 450+ pull requests and reviewed 300+ from teammates. Mentored a junior frontend engineer, who grew to mid level.',
       },
     ],
     stack: [
       'React',
       'TypeScript',
-      'Next.js',
+      'Redux Toolkit',
       'React Query',
+      'PrimeReact',
+      'SignalR',
       'React Native',
+      'Jest',
       'Playwright',
+      'AWS',
     ],
   },
 ]

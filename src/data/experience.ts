@@ -13,10 +13,17 @@ export const experience: ExperienceItem[] = [
     },
     period: { ru: '01.2026 — 08.2026', en: 'Jan 2026 — Aug 2026' },
     description: {
-      ru: 'CRM для ресторанов у румынского разработчика ПО для HoReCa: три отдельных приложения для администратора, кухни и официантов. Единственный фронтенд-разработчик на проекте, в паре с одним бэкенд-разработчиком.',
-      en: 'Restaurant CRM for a Romanian HoReCa software vendor: three separate apps for administrators, kitchen staff and waiters. The only frontend engineer on the project, working with one backend developer.',
+      ru: 'Три приложения румынского разработчика ПО для отелей и ресторанов: для официантов, кухни и администрации. Отвечал за редизайн фронтенда кухонного приложения, для официантов сделал карточки товаров и страницу оплаты.',
+      en: 'Three apps of a Romanian software vendor for hotels and restaurants: for waiters, the kitchen and administration. Owned the frontend redesign of the kitchen app, and built the product cards and the payment page for waiters.',
     },
-    technologies: ['React', 'TypeScript', 'Vite', 'Mantine', 'REST API'],
+    technologies: [
+      'React',
+      'TypeScript',
+      'Vite',
+      'Mantine',
+      'Vitest',
+      'Playwright',
+    ],
   },
   {
     company: { ru: 'TeamArt — EVCARGO', en: 'TeamArt — EVCARGO' },
@@ -47,11 +54,27 @@ export const experience: ExperienceItem[] = [
     technologies: [
       'React',
       'TypeScript',
-      'Next.js',
+      'Redux Toolkit',
       'React Query',
       'React Native',
+      'Jest',
       'Playwright',
+      'AWS',
     ],
+  },
+  {
+    company: { ru: 'Nova Poshta Moldova', en: 'Nova Poshta Moldova' },
+    location: { ru: 'Фриланс', en: 'Freelance' },
+    role: {
+      ru: 'Бэкенд, веб и мобильное приложение',
+      en: 'Backend, web and mobile',
+    },
+    period: { ru: '2022 — 2024', en: '2022 — 2024' },
+    description: {
+      ru: 'Компания по доставке посылок. Работал над бэкендом на Node.js, веб-фронтендом и мобильным приложением, включая оплату через банк.',
+      en: 'A parcel delivery company. Worked on the Node.js backend, the web frontend and the mobile app, including bank payments.',
+    },
+    technologies: ['Node.js'],
   },
   {
     company: { ru: 'Фриланс', en: 'Freelance' },
