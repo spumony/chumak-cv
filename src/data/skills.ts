@@ -3,8 +3,8 @@ import type { SkillCategory } from '../types'
 /**
  * Frontend first, always — it is the strongest match and the primary track.
  *
- * Every entry needs public evidence: commercial work, Rivella, Prosvetum or
- * Profit Controller.
+ * Every entry needs evidence: commercial work, an own project, or the owner's
+ * confirmation (the list was extended on 2026-12-19).
  * Do not add a skill without it — see docs/private/candidate-evidence.md.
  */
 export const skills: SkillCategory[] = [
@@ -22,7 +22,12 @@ export const skills: SkillCategory[] = [
       'Tailwind CSS',
       'TanStack Query',
       'Redux Toolkit',
+      'Redux-Saga',
+      'Zustand',
+      'React Hook Form',
+      'MUI',
       'Vite',
+      'Webpack',
       'Mantine',
       'PrimeReact',
       'Axios',
@@ -47,6 +52,7 @@ export const skills: SkillCategory[] = [
       'Playwright',
       'Jest',
       'Vitest',
+      'React Testing Library',
       'OpenSpec',
       'CI/CD (GitHub Actions)',
       'EAS',
@@ -59,8 +65,13 @@ export const skills: SkillCategory[] = [
     items: [
       'Node.js',
       'NestJS',
+      'Express',
+      'GraphQL',
+      'PHP / Laravel',
       'SQL',
       'PostgreSQL',
+      'MySQL',
+      'MongoDB',
       'Prisma',
       'Drizzle ORM',
       {
@@ -68,6 +79,9 @@ export const skills: SkillCategory[] = [
         en: 'PostgreSQL full-text search',
       },
       'Supabase',
+      'Firebase',
+      'Stripe',
+      'Webhooks',
       'pgvector',
       'Docker',
       'AWS (EC2, S3, RDS)',

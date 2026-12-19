@@ -74,7 +74,14 @@ export const experience: ExperienceItem[] = [
       ru: 'Компания по доставке посылок. Работал над бэкендом на Node.js, веб-фронтендом и мобильным приложением, включая оплату через банк.',
       en: 'A parcel delivery company. Worked on the Node.js backend, the web frontend and the mobile app, including bank payments.',
     },
-    technologies: ['Node.js'],
+    technologies: [
+      'Node.js',
+      'Express',
+      'MySQL',
+      'PHP / Laravel',
+      'React',
+      'React Native',
+    ],
   },
   {
     company: { ru: 'Фриланс', en: 'Freelance' },
