@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Aleksandr Chumak — Full-Stack Engineer",
-    "description": "Full-Stack Engineer with 5+ years in React, TypeScript and Next.js. Production CRMs for logistics and restaurants, React Native, and my own AI products taken from idea to release."
+    "description": "Full-Stack Engineer with 5+ years of commercial React and TypeScript. Logistics and restaurant CRMs for clients, and my own AI and React Native products on Next.js, Node.js and the Claude API."
   },
   "nav": {
     "work": "Work",
@@ -38,7 +38,7 @@
     "evidence": "Evidence",
     "stack": "Stack",
     "live": "Live",
-    "repo": "Source",
+    "repo": "Screens and details",
     "writeup": "Write-up"
   },
   "contact": {

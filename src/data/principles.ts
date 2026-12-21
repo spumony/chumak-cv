@@ -22,8 +22,8 @@ export const principles: Principle[] = [
       en: 'Evidence over claims',
     },
     body: {
-      ru: 'Решения записываю, важные границы покрываю тестами. Числа на сайте взяты из реальных прогонов тестов и кода.',
-      en: 'I write decisions down and test the boundaries that matter. The numbers on this site come from real test runs and code.',
+      ru: 'Решения записываю, важные границы покрываю тестами.',
+      en: 'I write decisions down and test the boundaries that matter.',
     },
   },
 ]

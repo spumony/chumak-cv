@@ -51,6 +51,8 @@ export type CaseStudy = {
   /** Short verified facts. Every one must be defensible in an interview. */
   evidence?: LocalizedString[]
   stack: string[]
+  /** One screenshot, from public/. Width and height reserve the space. */
+  image?: { src: string; width: number; height: number; alt: LocalizedString }
   links?: {
     live?: string
     repo?: string
@@ -80,7 +82,7 @@ export type ExperienceItem = {
   role: LocalizedString
   /** Free-form period label, e.g. "Feb 2021 — Dec 2025" / "02.2021 — 12.2025". */
   period: LocalizedString
-  description: LocalizedString
+  description?: LocalizedString
   bullets?: LocalizedString[]
   technologies: string[]
   logo?: string

@@ -13,8 +13,8 @@ export const hero: HeroData = {
   },
   // Two sentences: the cards below carry the detail.
   pitch: {
-    ru: '5+ лет в продакшене: веб и мобильные продукты на React и React Native, с 2025 года в роли Senior. Свои продукты довожу до релиза: Rivella в 2026 году работала в продакшене у нескольких клиентов, включая клуб симрейсинга, Prosvetum опубликован в App Store.',
-    en: '5+ years shipping production web and mobile software in React and React Native, senior since 2025. I take my own products all the way to release: Rivella ran in production at several businesses, including a sim-racing club, in 2026, and Prosvetum is on the App Store.',
+    ru: '5+ лет коммерческой разработки на React и TypeScript, с 2025 года Senior. Почти пять из них делал CRM для логистики, в которой каждый день работали около 200 диспетчеров. В 2026 году сделал и запустил Rivella, ассистента на Claude API, в продакшене у нескольких компаний, и выпустил в App Store Prosvetum, приложение на React Native.',
+    en: '5+ years of commercial React and TypeScript, senior since 2025. I spent almost five of them on a logistics CRM that about 200 dispatchers used every day. In 2026 I also built and ran Rivella, a Claude API assistant, in production at several businesses, and published Prosvetum, a React Native app, on the App Store.',
   },
   // Citizenship lives in the proof strip, so it is not repeated here.
   availability: {
@@ -22,7 +22,7 @@ export const hero: HeroData = {
     en: 'Remote or relocation within the EU · Available immediately',
   },
   proof: [
-    { ru: '5+ лет в продакшене', en: '5+ years in production' },
+    { ru: '5+ лет коммерческого React', en: '5+ years of commercial React' },
     { ru: 'Senior с 2025 года', en: 'Senior since 2025' },
     { ru: 'AI-продукт в продакшене', en: 'AI product in production' },
     {

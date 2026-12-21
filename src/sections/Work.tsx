@@ -49,6 +49,17 @@ export function Work() {
                 {pick(caseStudy.context)}
               </p>
 
+              {caseStudy.image && (
+                <img
+                  src={caseStudy.image.src}
+                  width={caseStudy.image.width}
+                  height={caseStudy.image.height}
+                  alt={pick(caseStudy.image.alt)}
+                  loading="lazy"
+                  className="mt-5 h-auto w-full rounded-xl border border-border"
+                />
+              )}
+
               <div className="mt-5 flex flex-col gap-4">
                 <div>
                   <h4 className={subheading}>{t('work.role')}</h4>

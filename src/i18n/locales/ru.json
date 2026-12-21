@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Александр Чумак — Full-Stack инженер",
-    "description": "Full-Stack инженер, 5+ лет на React, TypeScript и Next.js. Коммерческие CRM для логистики и ресторанов, React Native и свои AI-продукты от идеи до релиза."
+    "description": "Full-Stack инженер, 5+ лет коммерческой разработки на React и TypeScript. CRM для логистики и ресторанов у клиентов и свои продукты с AI и на React Native: Next.js, Node.js, Claude API."
   },
   "nav": {
     "work": "Работы",
@@ -38,7 +38,7 @@
     "evidence": "Факты",
     "stack": "Стек",
     "live": "Открыть",
-    "repo": "Код",
+    "repo": "Экраны и подробности",
     "writeup": "Разбор"
   },
   "contact": {

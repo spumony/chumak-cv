@@ -51,9 +51,11 @@ export function Experience() {
                 </span>
               </div>
 
-              <p className="mt-4 text-text-secondary">
-                {pick(item.description)}
-              </p>
+              {item.description && (
+                <p className="mt-4 text-text-secondary">
+                  {pick(item.description)}
+                </p>
+              )}
 
               {item.bullets && item.bullets.length > 0 && (
                 <ul className="mt-4 flex flex-col gap-2.5">

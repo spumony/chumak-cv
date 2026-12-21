@@ -1,7 +1,7 @@
 import type { ExperienceItem } from '../types'
 
 // One sentence of scope per role. Project detail lives in the Selected work
-// cards; the bullets under EVCARGO cover what I did for the TeamArt team.
+// cards; the bullets under EV Cargo cover what I did for the TeamArt team.
 // Facts are governed by docs/private/candidate-evidence.md.
 export const experience: ExperienceItem[] = [
   {
@@ -26,7 +26,7 @@ export const experience: ExperienceItem[] = [
     ],
   },
   {
-    company: { ru: 'TeamArt — EVCARGO', en: 'TeamArt — EVCARGO' },
+    company: { ru: 'TeamArt — EV Cargo', en: 'TeamArt — EV Cargo' },
     location: { ru: 'Удалённо', en: 'Remote' },
     role: {
       ru: 'Frontend-разработчик, Senior с января 2025',
@@ -34,13 +34,13 @@ export const experience: ExperienceItem[] = [
     },
     period: { ru: '02.2021 — 12.2025', en: 'Feb 2021 — Dec 2025' },
     description: {
-      ru: 'Пять лет на CRM для логистики и перевозок британского оператора, веб и мобильное приложение, в кросс-функциональной Scrum-команде.',
-      en: 'Five years on a logistics and transport CRM for a UK logistics operator, web and mobile, in a cross-functional Scrum team.',
+      ru: 'Почти пять лет на CRM для логистики и перевозок британского оператора, веб и мобильное приложение, в кросс-функциональной Scrum-команде.',
+      en: 'Almost five years on a logistics and transport CRM for a UK logistics operator, web and mobile, in a cross-functional Scrum team.',
     },
     bullets: [
       {
-        ru: 'В январе 2025 года стал Senior, взяв на себя фронтенд EVCARGO: спроектировал архитектуру и структуру проекта, вместе со старшим бэкенд-разработчиком обсуждал с клиентом архитектуру, требования и оценки.',
-        en: 'Promoted to Senior in January 2025 after taking ownership of the EVCARGO frontend: designed its architecture and project structure, and joined client calls with the senior backend engineer on architecture, requirements and estimates.',
+        ru: 'В январе 2025 года стал Senior, взяв на себя фронтенд EV Cargo: взял на себя архитектуру и структуру проекта, вместе со старшим бэкенд-разработчиком обсуждал с клиентом требования и оценки.',
+        en: 'Promoted to Senior in January 2025 after taking ownership of the EV Cargo frontend: took ownership of its architecture and project structure, and joined client calls with the senior backend engineer on requirements and estimates.',
       },
       {
         ru: 'Первый инженер в молдавском офисе TeamArt, который за год вырос примерно до 15 инженеров. Вводил в курс дела тех, кто приходил на мой проект, и проверял их первые pull request.',
@@ -70,10 +70,16 @@ export const experience: ExperienceItem[] = [
       en: 'Backend, web and mobile',
     },
     period: { ru: '2022 — 2024', en: '2022 — 2024' },
-    description: {
-      ru: 'Компания по доставке посылок. Работал над бэкендом на Node.js, веб-фронтендом и мобильным приложением, включая оплату через банк.',
-      en: 'A parcel delivery company. Worked on the Node.js backend, the web frontend and the mobile app, including bank payments.',
-    },
+    bullets: [
+      {
+        ru: 'Бэкенд: написал бэкенд на Node.js (Express, MySQL), которым пользовался клиент: оплата банковской картой, эндпоинты заявок на доставку и миграции базы данных.',
+        en: 'Backend: Wrote a Node.js backend on Express and MySQL, used by the client: bank card payments, delivery request endpoints and database migrations.',
+      },
+      {
+        ru: 'Веб и мобильное: сделал калькуляторы стоимости доставки и лендинги на React и TypeScript и экран накладных в приложении на React Native.',
+        en: 'Web and mobile: Built delivery cost calculators and landing pages in React and TypeScript, and the waybills screen of the React Native app.',
+      },
+    ],
     technologies: [
       'Node.js',
       'Express',
