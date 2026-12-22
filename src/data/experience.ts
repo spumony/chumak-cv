@@ -63,33 +63,6 @@ export const experience: ExperienceItem[] = [
     ],
   },
   {
-    company: { ru: 'Nova Poshta Moldova', en: 'Nova Poshta Moldova' },
-    location: { ru: 'Фриланс', en: 'Freelance' },
-    role: {
-      ru: 'Бэкенд, веб и мобильное приложение',
-      en: 'Backend, web and mobile',
-    },
-    period: { ru: '2022 — 2024', en: '2022 — 2024' },
-    bullets: [
-      {
-        ru: 'Бэкенд: написал бэкенд на Node.js (Express, MySQL), которым пользовался клиент: оплата банковской картой, эндпоинты заявок на доставку и миграции базы данных.',
-        en: 'Backend: Wrote a Node.js backend on Express and MySQL, used by the client: bank card payments, delivery request endpoints and database migrations.',
-      },
-      {
-        ru: 'Веб и мобильное: сделал калькуляторы стоимости доставки и лендинги на React и TypeScript и экран накладных в приложении на React Native.',
-        en: 'Web and mobile: Built delivery cost calculators and landing pages in React and TypeScript, and the waybills screen of the React Native app.',
-      },
-    ],
-    technologies: [
-      'Node.js',
-      'Express',
-      'MySQL',
-      'PHP / Laravel',
-      'React',
-      'React Native',
-    ],
-  },
-  {
     company: { ru: 'Фриланс', en: 'Freelance' },
     location: { ru: 'Удалённо', en: 'Remote' },
     role: {
